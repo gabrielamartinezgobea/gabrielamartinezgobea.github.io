@@ -1,173 +1,88 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>GABRIELA | Marketing & Desarrollo Web</title>
-
-    <meta name="description" content="Portfolio de Gabriela, mercadóloga y estudiante de Desarrollo de Aplicaciones Web. Marketing, desarrollo web, UX/UI y creatividad.">
-
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Gabriela Martínez: marketing, desarrollo web, UX/UI y creatividad.">
+  <title>Gabriela Martínez | Marketing y desarrollo web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
 </head>
-
 <body>
+  <header class="site-header">
+    <a class="logo" href="#inicio" aria-label="Volver al inicio">Gabriela<span class="logo-flower" aria-hidden="true">✿</span></a>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a><a href="#logico">Lado lógico</a><a href="#creativo">Lado creativo</a><a href="#encuentro">Sobre mí</a><a href="#contacto">Contacto</a>
+    </nav>
+    <span class="nav-note">IDEAS&nbsp; · &nbsp;SENSIBILIDAD&nbsp; · &nbsp;TECNOLOGÍA</span>
+  </header>
 
-    <!-- Navegación -->
-    <header>
-        <nav>
-            <a href="#inicio" class="logo">Gabriela Martínez</a>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-intro"><span class="eyebrow">UN UNIVERSO DE IDEAS</span><p>Una mente, dos mundos<br>y muchas ideas por descubrir.</p></div>
+      <div class="brain-wrap" aria-label="Ilustración botánica de un cerebro que une lógica y creatividad" role="img">
+        <div class="brain-glow brain-glow-left"></div><div class="brain-glow brain-glow-right"></div>
+        <img src="images/brain.svg" alt="Cerebro botánico con ramas, flores y pequeños puntos de luz">
+      </div>
+      <div class="world world-left" id="logico">
+        <span class="world-kicker">01 / PENSAMIENTO ANALÍTICO</span>
+        <h1>Mi lado<br><em>lógico</em></h1>
+        <p>Ideas que toman forma a través del código, la estructura y la curiosidad.</p>
+        <a class="discover discover-teal" href="#desarrollo">Descubrir <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="world world-right" id="creativo">
+        <span class="world-kicker">02 / PENSAMIENTO CREATIVO</span>
+        <h2>Mi lado<br><em>creativo</em></h2>
+        <p>Estrategia, comunicación y creatividad para conectar ideas con personas.</p>
+        <a class="discover discover-clay" href="#marketing">Descubrir <span aria-hidden="true">↗</span></a>
+      </div>
+      <a class="scroll-cue" href="#encuentro"><span></span> DESLIZA PARA EXPLORAR</a>
+      <div class="music-widget" aria-label="Acceso al rincón sonoro">
+        <span class="music-label">¿Te apetece música?</span>
+        <button class="music-button music-open" type="button" aria-expanded="false" aria-controls="music-panel"><span class="music-icon">♫</span><span class="music-state">Crear ambiente</span><span aria-hidden="true">⌃</span></button>
+      </div>
+    </section>
 
-            <ul>
-                <li><a href="#sobre-mi">Sobre mí</a></li>
-                <li><a href="#proyectos">Proyectos</a></li>
-                <li><a href="#ideas">Ideas</a></li>
-                <li><a href="#contacto">Contacto</a></li>
-            </ul>
-        </nav>
-    </header>
+    <section class="intro-section" id="encuentro">
+      <p class="section-label">EL PUNTO DE ENCUENTRO</p>
+      <h2>Dos formas de pensar.<br><em>Una manera de crear.</em></h2>
+      <div class="intro-copy"><p>Soy mercadóloga con más de 10 años de experiencia y estudiante de Desarrollo de Aplicaciones Web. Me gusta observar cómo se conectan las personas, las ideas y la tecnología.</p><p>Ahora estoy uniendo esos dos mundos para crear experiencias digitales funcionales, intuitivas y visualmente atractivas.</p></div>
+    </section>
 
+    <section class="detail-section logical-section" id="desarrollo">
+      <div class="detail-heading"><p class="section-label">01 / MI LADO LÓGICO</p><h2>Curiosidad que<br><em>se convierte en código.</em></h2></div>
+      <div class="detail-content"><p>Estoy formándome en Desarrollo de Aplicaciones Web y explorando cómo construir experiencias digitales desde la idea hasta su funcionamiento.</p><div class="detail-card"><span class="card-index">A — DESARROLLO WEB</span><h3>Proyectos en construcción</h3><p>Aplicaciones web, ejercicios y experimentos que forman parte de mi aprendizaje.</p></div><div class="detail-card"><span class="card-index">B — UX / UI</span><h3>Diseñar pensando en las personas</h3><p>Me interesa que cada experiencia sea clara, útil, accesible y agradable de utilizar.</p></div></div>
+    </section>
 
-    <!-- Hero / Presentación -->
-    <main>
+    <section class="detail-section creative-section" id="marketing">
+      <div class="detail-heading"><p class="section-label">02 / MI LADO CREATIVO</p><h2>Ideas que conectan<br><em>con las personas.</em></h2></div>
+      <div class="detail-content"><p>Mi recorrido en marketing me ha enseñado a entender marcas, necesidades y proyectos, y a convertir objetivos en mensajes y experiencias.</p><div class="detail-card"><span class="card-index">A — MARKETING</span><h3>Branding & estrategia</h3><p>Proyectos de branding, estrategia y desarrollo de proyectos de marketing.</p></div><div class="detail-card"><span class="card-index">B — CREATIVIDAD</span><h3>Comunicación visual</h3><p>Una selección de ideas y trabajos relacionados con diseño y comunicación visual.</p></div></div>
+    </section>
 
-        <section id="inicio" class="hero">
+    <section class="ideas-section" id="ideas"><p class="section-label">LABORATORIO DE IDEAS</p><h2>Ideas en<br><em>construcción.</em></h2><p>Un espacio para compartir conceptos, aprendizajes y proyectos que estoy explorando. No todo tiene que estar terminado para ser interesante.</p><span class="flower-mark" aria-hidden="true">✳</span></section>
 
-            <p class="eyebrow">MARKETING meet TECHNOLOGY</p>
-
-            <h1>
-                Marketing y Desarrollo de aplicaciones
-                en un solo cerebro
-            </h1>
-
-            <p class="hero-text">
-                Soy mercadóloga con más de 10 años de experiencia
-                y estudiante de Desarrollo de Aplicaciones Web,
-                apasionada por crear experiencias digitales que lleven la interactividad con
-                los clientes al próximo nivel.
-            </p>
-
-            <div class="hero-buttons">
-                <a href="#proyectos" class="button">Ver proyectos</a>
-                <a href="#sobre-mi" class="button secondary">Conocerme</a>
-            </div>
-
-        </section>
-
-
-        <!-- Sobre mí -->
-        <section id="sobre-mi">
-
-            <p class="section-label">Conóceme</p>
-
-            <h2>De marketing a tecnología.</h2>
-
-            <p>
-                Mi experiencia en marketing me ha enseñado a entender
-                las necesidades de las personas, las marcas y los proyectos.
-                Actualmente estoy ampliando esa perspectiva estudiando
-                Desarrollo de Aplicaciones Web.
-            </p>
-
-            <p>
-                Me interesa especialmente el desarrollo web y la UX/UI,
-                buscando crear productos digitales que sean funcionales,
-                intuitivos y visualmente atractivos.
-            </p>
-
-        </section>
-
-
-        <!-- Proyectos -->
-        <section id="proyectos">
-
-            <p class="section-label">PROYECTOS</p>
-
-            <h2>Lo que he creado.</h2>
-
-            <div class="projects-grid">
-
-                <article class="project-card">
-                    <span>DESARROLLO WEB</span>
-                    <h3>Próximamente</h3>
-                    <p>
-                        Proyectos de desarrollo de aplicaciones web
-                        y experiencias digitales
-                    </p>
-                </article>
-
-
-                <article class="project-card">
-                    <span>MARKETING</span>
-                    <h3>Branding & estrategia</h3>
-                    <p>
-                        Proyectos de branding, estrategia y desarrollo
-                        de proyectos de marketing.
-                    </p>
-                </article>
-
-
-                <article class="project-card">
-                    <span>CREATIVIDAD</span>
-                    <h3>Arte gráfico</h3>
-                    <p>
-                        Una selección de proyectos de diseño y
-                        comunicación visual.
-                    </p>
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- Laboratorio de ideas -->
-        <section id="ideas">
-
-            <p class="section-label">LABORATORIO DE IDEAS</p>
-
-            <h2>Ideas en construcción</h2>
-
-            <p>
-                Un espacio para compartir ideas, conceptos y proyectos
-                que estoy explorando. No todo tiene que estar terminado
-                para ser interesante y aportar a un ecosistema digital
-            </p>
-
-        </section>
-
-
-        <!-- Contacto -->
-        <section id="contacto">
-
-            <p class="section-label">Contáctame</p>
-
-            <h2>Estamos a un mensaje de crear...</h2>
-
-            <p>
-                Si quieres conocer más sobre mi trabajo o colaborar
-                en un proyecto, puedes encontrarme aquí:
-            </p>
-
-            <div class="contact-links">
-                <a href="https://github.com/gabrielamartinezgobea" target="_blank">
-                    GitHub
-                </a>
-
-                <a href="#" target="_blank">
-                    LinkedIn
-                </a>
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 Gabriela Martinez. Hecho con HTML, CSS, PHP y mucha curiosidad.</p>
-    </footer>
-
+    <section class="contact-section" id="contacto"><p class="section-label">¿HABLAMOS?</p><h2>Todo empieza<br><em>con una idea.</em></h2><p>Si quieres conocer más sobre mi trabajo o colaborar en un proyecto, puedes encontrarme aquí:</p><div class="contact-links"><a href="https://github.com/gabrielamartinezgobea" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a><a href="#" aria-label="Añadir enlace de LinkedIn">LinkedIn <span>↗</span></a><a href="#" class="whatsapp-link" aria-label="Añadir enlace de WhatsApp">WhatsApp <span>↗</span></a></div><p class="linkedin-note">Añadiremos tus enlaces de LinkedIn y WhatsApp cuando tengas las direcciones que quieras hacer públicas.</p></section>
+    <aside class="music-panel" id="music-panel" aria-hidden="true" aria-label="Rincón sonoro">
+      <div class="music-panel-top"><span class="panel-kicker">EL RINCÓN SONORO</span><button class="music-close" type="button" aria-label="Cerrar música">×</button></div>
+      <h2>¡Hola! ¿Quieres poner un poco de ambiente antes de conocer más a Gabriela?</h2>
+      <p>Elige cómo quieres acompañar este recorrido.</p>
+      <div class="music-side-options" role="group" aria-label="Elegir universo musical">
+        <button type="button" class="music-side is-selected" data-side="logico" aria-pressed="true"><span class="side-flower">✧</span><span>Mi lado lógico</span></button>
+        <button type="button" class="music-side" data-side="creativo" aria-pressed="false"><span class="side-flower">✿</span><span>Mi lado creativo</span></button>
+      </div>
+      <div class="music-selection" aria-live="polite">
+        <span class="selection-title">Selección sonora</span>
+        <p class="selection-description">Tres canciones elegidas por mí para pensar, explorar y concentrarse.</p>
+        <div class="music-placeholder"><span class="music-note">♫</span><span>Las canciones estarán aquí muy pronto.</span></div>
+        <p class="privacy-note">También podrás valorar y sugerir canciones. Tus respuestas serán privadas y solo yo podré verlas.</p>
+      </div>
+      <p class="playlist-note">La música no se reproduce automáticamente. Añadiremos las canciones y las playlists de Spotify cuando estén elegidas.</p>
+    </aside>
+  </main>
+  <footer><span>© <span id="year">2026</span> Gabriela Martínez</span><span>Hecho con HTML, CSS y mucha curiosidad.</span><a href="#inicio">Volver arriba ↑</a></footer>
 </body>
 </html>
